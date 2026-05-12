@@ -1,0 +1,3 @@
+/Users/joaopaulolima/Documents/dashmed novo/_document_inventory/by_category/apresentacoes.paths.txt
+/Users/joaopaulolima/Documents/dashmed novo/_document_inventory/by_category/imagens.paths.txt
+/Users/joaopaulolima/Documents/dashmed novo/_document_inventory/by_category/pdf.paths.txt

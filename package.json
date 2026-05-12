@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix Dashmed_2 run dev",
+    "build": "npm --prefix Dashmed_2 run build",
+    "lint": "npm --prefix Dashmed_2 run lint",
+    "preview": "npm --prefix Dashmed_2 run preview",
+    "push": "git -C Dashmed_2 push"
+  },
+  "dependencies": {
+    "recharts": "^3.8.1"
+  }
+}

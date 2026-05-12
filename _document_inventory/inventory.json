@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-05-06T21:06:23Z",
+  "roots_scanned": [
+    "/Users/joaopaulolima/Documents/dashmed novo",
+    "/Users/joaopaulolima/Documents/DashMed"
+  ],
+  "note": "Arquivos sob _document_inventory/ são artefatos de inventário e não entram na lista files[].",
+  "total_files": 5,
+  "by_category": {
+    "apresentacoes": 1,
+    "config_env": 1,
+    "imagens": 2,
+    "pdf": 1
+  },
+  "errors": [],
+  "files": [
+    {
+      "name": "DashMed_Proposta_Comercial.pptx",
+      "path": "/Users/joaopaulolima/Documents/DashMed/DashMed_Proposta_Comercial.pptx",
+      "size_bytes": 903610,
+      "extension": ".pptx",
+      "modified_iso": "2026-04-01T12:38:43Z",
+      "category": "apresentacoes"
+    },
+    {
+      "name": "dash .env",
+      "path": "/Users/joaopaulolima/Documents/dashmed novo/dash .env",
+      "size_bytes": 291,
+      "extension": ".env",
+      "modified_iso": "2026-05-06T21:04:59Z",
+      "category": "config_env"
+    },
+    {
+      "name": "WhatsApp Image 2026-03-31 at 15.11.26.jpeg",
+      "path": "/Users/joaopaulolima/Documents/DashMed/WhatsApp Image 2026-03-31 at 15.11.26.jpeg",
+      "size_bytes": 57056,
+      "extension": ".jpeg",
+      "modified_iso": "2026-04-01T04:14:10Z",
+      "category": "imagens"
+    },
+    {
+      "name": "WhatsApp Image 2026-03-31 at 15.11.32.jpeg",
+      "path": "/Users/joaopaulolima/Documents/DashMed/WhatsApp Image 2026-03-31 at 15.11.32.jpeg",
+      "size_bytes": 62270,
+      "extension": ".jpeg",
+      "modified_iso": "2026-04-01T04:14:15Z",
+      "category": "imagens"
+    },
+    {
+      "name": "DashMed_Proposta_Comercial.pptx.pdf",
+      "path": "/Users/joaopaulolima/Documents/DashMed/DashMed_Proposta_Comercial.pptx.pdf",
+      "size_bytes": 1285718,
+      "extension": ".pdf",
+      "modified_iso": "2026-04-01T12:40:59Z",
+      "category": "pdf"
+    }
+  ]
+}
